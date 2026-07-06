@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anki Word Capture Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1>Anki Word Capture</h1>
+      <p class="lead">Configure AnkiConnect, card fields, languages, and tags.</p>
+
+      <form id="options-form" class="card">
+        <label>
+          <span>AnkiConnect URL</span>
+          <input name="ankiConnectUrl" required>
+        </label>
+
+        <label>
+          <span>Deck name</span>
+          <input name="deckName" required>
+        </label>
+
+        <label>
+          <span>Model name</span>
+          <input name="modelName" required>
+        </label>
+
+        <div class="grid">
+          <label>
+            <span>Word field</span>
+            <input name="wordField" required>
+          </label>
+
+          <label>
+            <span>Translation field</span>
+            <input name="translationField" required>
+          </label>
+
+          <label>
+            <span>Sentence field</span>
+            <input name="sentenceField" required>
+          </label>
+        </div>
+
+        <div class="grid two">
+          <label>
+            <span>Source language</span>
+            <input name="sourceLang" required>
+          </label>
+
+          <label>
+            <span>Target language</span>
+            <input name="targetLang" required>
+          </label>
+        </div>
+
+        <label>
+          <span>Tags, comma-separated</span>
+          <input name="tags">
+        </label>
+
+        <div class="actions">
+          <button type="submit">Save settings</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>

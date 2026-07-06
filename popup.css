@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8f5ee;
+  color: #18181b;
+}
+
+body {
+  width: 390px;
+  min-height: 460px;
+  margin: 0;
+  background: #f8f5ee;
+}
+
+.popup-shell {
+  padding: 16px;
+}
+
+.header {
+  margin-bottom: 14px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 22px;
+  letter-spacing: -0.03em;
+}
+
+.header p {
+  margin-top: 4px;
+  color: #71717a;
+  font-size: 13px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding: 4px;
+  border-radius: 999px;
+  background: #ebe7dc;
+}
+
+.tab {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 10px;
+  background: transparent;
+  color: #52525b;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+.tab.is-active {
+  background: #18181b;
+  color: #ffffff;
+}
+
+.panel {
+  display: none;
+}
+
+.panel.is-active {
+  display: block;
+}
+
+.status-card,
+.settings-form {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid rgba(24, 24, 27, 0.12);
+  border-radius: 18px;
+  background: #fffdf8;
+  box-shadow: 0 14px 38px rgba(24, 24, 27, 0.08);
+}
+
+.status-card + .status-card {
+  margin-top: 10px;
+}
+
+.status-card.muted {
+  background: #f7f1e3;
+  box-shadow: none;
+}
+
+h2 {
+  font-size: 15px;
+}
+
+.status-card p,
+.form-status {
+  color: #52525b;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+label {
+  display: grid;
+  gap: 5px;
+  font-weight: 800;
+}
+
+label span {
+  color: #52525b;
+  font-size: 12px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d4d4d8;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #ffffff;
+  color: #18181b;
+  font: inherit;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.field-grid.two {
+  grid-template-columns: 1fr 1fr;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 12px;
+  background: #18181b;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+button.secondary {
+  background: #e7e5e4;
+  color: #292524;
+}
+
+button.wide {
+  width: 100%;
+}
+
+.form-status {
+  min-height: 18px;
+}
+
+.is-success {
+  color: #15803d !important;
+}
+
+.is-error {
+  color: #dc2626 !important;
+}

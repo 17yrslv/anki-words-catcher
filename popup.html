@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anki Word Capture</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="header">
+        <div>
+          <h1>Anki Word Capture</h1>
+          <p>Translate, review, add to Anki.</p>
+        </div>
+      </header>
+
+      <nav class="tabs" aria-label="Popup tabs">
+        <button class="tab is-active" type="button" data-tab="status">Status</button>
+        <button class="tab" type="button" data-tab="settings">Settings</button>
+      </nav>
+
+      <section class="panel is-active" data-panel="status">
+        <div class="status-card">
+          <h2>Connection</h2>
+          <p id="connection-status">Click the button to check AnkiConnect.</p>
+          <button id="test-anki" type="button">Check Anki connection</button>
+        </div>
+
+        <div class="status-card muted">
+          <h2>How to use</h2>
+          <p>Select an English word on a page, wait for translation, then press <strong>Alt+A</strong> to review the card.</p>
+        </div>
+      </section>
+
+      <section class="panel" data-panel="settings">
+        <form id="settings-form" class="settings-form">
+          <label>
+            <span>Deck name</span>
+            <select name="deckName" required></select>
+          </label>
+
+          <button class="secondary wide" id="load-decks" type="button">Load decks from Anki</button>
+
+          <label>
+            <span>Model name</span>
+            <select name="modelName" required></select>
+          </label>
+
+          <button class="secondary wide" id="load-models" type="button">Load models from Anki</button>
+
+          <div class="field-grid">
+            <label>
+              <span>Word field</span>
+              <select name="wordField" required></select>
+            </label>
+
+            <label>
+              <span>Translation field</span>
+              <select name="translationField" required></select>
+            </label>
+
+            <label>
+              <span>Sentence field</span>
+              <select name="sentenceField" required></select>
+            </label>
+          </div>
+
+          <label>
+            <span>AnkiConnect URL</span>
+            <input name="ankiConnectUrl" required>
+          </label>
+
+          <div class="field-grid two">
+            <label>
+              <span>Source language</span>
+              <input name="sourceLang" required>
+            </label>
+
+            <label>
+              <span>Target language</span>
+              <input name="targetLang" required>
+            </label>
+          </div>
+
+          <label>
+            <span>Tags</span>
+            <input name="tags" placeholder="chrome-extension, word-capture">
+          </label>
+
+          <div class="actions">
+            <button class="secondary" id="test-anki-settings" type="button">Check connection</button>
+            <button type="submit">Save</button>
+          </div>
+
+          <p id="settings-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
